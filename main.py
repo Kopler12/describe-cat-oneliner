@@ -5,6 +5,7 @@ Writes a single line describing one very specific cat to
 /output/entry.txt. Stdlib only, no network, no input files.
 """
 
+# The entry stays in one plain string so nothing else can sneak into the line.
 import os
 
 ENTRY = (
